@@ -1,9 +1,9 @@
 
-# CustomerMind AI
+# NextMind AI
 
 ### Customer support that remembers.
 
-CustomerMind AI is an intelligent customer support
+NextMind AI is an intelligent customer support
 agent powered by persistent AI memory. Unlike
 traditional stateless chatbots, it remembers
 previous customer interactions, complaints,
@@ -17,7 +17,7 @@ their complaints and preferences.
 
 ## Solution
 
-CustomerMind AI integrates Hindsight Cloud with
+NextMind AI integrates Hindsight Cloud with
 a large language model and a business database
 to deliver personalized customer assistance.
 
